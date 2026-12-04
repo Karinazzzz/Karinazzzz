@@ -1,6 +1,6 @@
 ## When Nine Models Agree
 
-[![DeepSeek and GPT open the model arena, with MiniMax as guest host and seven other contestants watching](assets/model-arena.jpg)](https://github.com/Karinazzzz/llm-decision-eval#readme)
+[![Retro comic: MiniMax raises the clapperboard as DeepSeek and GPT face off above seven contestants](assets/model-arena-comic.jpg)](https://github.com/Karinazzzz/llm-decision-eval#readme)
 
 In five of six events, all nine models picked the same outcome. Their unanimous pick was right three times and wrong twice. This study examines how much confidence the models assigned, which facts they relied on, and how often they changed their answers during review.
 
