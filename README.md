@@ -1,11 +1,9 @@
-## 多模型决策评测
+## Evaluating language model forecasts
 
-9 个模型都猜曼城赢，结果维拉 2∶1 获胜。给维拉 26% 胜率和只给 18% 胜率的两个回答，该怎么评分？
+Nine models picked Manchester City to win. Aston Villa won 2–1. One model had given Villa a 26% chance, another just 18%. Both picked the wrong winner. How much credit should each forecast get?
 
-[查看项目与单场图解 →](https://github.com/Karinazzzz/llm-decision-eval#readme)
+[Explore the evaluation and match graphic](https://github.com/Karinazzzz/llm-decision-eval#readme) (in Chinese)
 
-| 想了解什么 | 从这里看 |
-| --- | --- |
-| 6 场比赛、54 条赛前预测，模型的概率给得有多准？ | [逐场预测与积分榜](https://github.com/Karinazzzz/llm-decision-eval/blob/main/outputs/积分榜.md) |
-| 模型在什么时候改判、跳过或回答失败？ | [历史回放与复核结果](https://github.com/Karinazzzz/llm-decision-eval/blob/main/outputs/历史回放.md) |
-| 怎样从存档重新算出这些结果？ | [用 Python 复现](https://github.com/Karinazzzz/llm-decision-eval#复现) |
+- [Forecasts and scores](https://github.com/Karinazzzz/llm-decision-eval/blob/main/outputs/积分榜.md) — Compare 54 predictions across six matches and see how the ranking changes when one match is added.
+- [Historical replay](https://github.com/Karinazzzz/llm-decision-eval/blob/main/outputs/历史回放.md) — See how often models changed their picks during review, and how skipped questions and failed calls affected the results.
+- [Reproduce the results](https://github.com/Karinazzzz/llm-decision-eval#复现) — Recalculate the scores from archived responses using Python’s standard library.
