@@ -1,13 +1,15 @@
 ## When Nine Models Agree
 
+[![DeepSeek and GPT open the model arena, with MiniMax as guest host and seven other contestants watching](assets/model-arena.jpg)](https://github.com/Karinazzzz/llm-decision-eval#readme)
+
 In five of six events, all nine models picked the same outcome. Their unanimous pick was right three times and wrong twice. This study examines how much confidence the models assigned, which facts they relied on, and how often they changed their answers during review.
 
 [Read the study](https://github.com/Karinazzzz/llm-decision-eval#readme) · [中文版](https://github.com/Karinazzzz/llm-decision-eval/blob/main/README.zh-CN.md)
 
 ## Tracing multi-agent review decisions
 
-A downstream market-review dashboard preserves model votes, rule checks and the final disposition of each proposal. This excerpt uses three synthetic cases to show how a reviewer can trace a veto back to its rule.
-
-[![Three synthetic review cases in the downstream dashboard](https://raw.githubusercontent.com/Karinazzzz/daily_stock_analysis/main/docs/portfolio/review-demo.png)](https://github.com/Karinazzzz/daily_stock_analysis#readme)
+A downstream market-review dashboard preserves model votes, rule checks and the final disposition of each proposal. The linked case study uses three synthetic cases to show how a reviewer can trace a veto back to its rule.
 
 [English case study](https://github.com/Karinazzzz/daily_stock_analysis#readme) · [中文案例](https://github.com/Karinazzzz/daily_stock_analysis/blob/main/docs/portfolio/README.zh-CN.md)
+
+[Cover artwork](assets/artwork.md)
