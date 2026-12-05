@@ -1,4 +1,10 @@
-## When Nine Models Agree
+# AI decision evaluation and review
+
+> **For product and risk teams** · Can we tell when AI reviewers change their minds and why a proposal was blocked?
+>
+> **For engineers** · Explore paired forecasts, reproducible scoring and a rule-by-rule offline decision replay.
+
+## What changes when a model revises its forecast?
 
 [![Retro comic: MiniMax raises the clapperboard as DeepSeek and GPT face off above seven contestants](assets/model-arena-comic.jpg)](https://github.com/Karinazzzz/llm-decision-eval#readme)
 
@@ -8,8 +14,18 @@ In five of six events, all nine models picked the same outcome. Their unanimous 
 
 ## Tracing multi-agent review decisions
 
+[![Three-panel comic illustrating the veto in a multi-agent review](assets/multi-agent-ai-niang-veto-banner.jpg)](https://github.com/Karinazzzz/daily_stock_analysis#readme)
+
 A downstream market-review dashboard preserves model votes, rule checks and the final disposition of each proposal. The linked case study uses three synthetic cases to show how a reviewer can trace a veto back to its rule.
 
 [English case study](https://github.com/Karinazzzz/daily_stock_analysis#readme) · [中文案例](https://github.com/Karinazzzz/daily_stock_analysis/blob/main/docs/portfolio/README.zh-CN.md)
+
+```mermaid
+flowchart LR
+    A[Reviewing AI decisions] --> B[Forecast evaluation]
+    A --> C[Market review]
+    B --> D[Measure revisions and accuracy]
+    C --> E[Trace votes and rule vetoes]
+```
 
 [Cover artwork](assets/artwork.md)
