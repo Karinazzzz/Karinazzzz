@@ -1,5 +1,7 @@
 # AI decision evaluation and review
 
+English · [中文主页](https://github.com/Karinazzzz/Karinazzzz/blob/main/README.zh-CN.md)
+
 > **For product and risk teams** · Can we tell when AI reviewers change their minds and why a proposal was blocked?
 >
 > **For engineers** · Explore paired forecasts, reproducible scoring and a rule-by-rule offline decision replay.
