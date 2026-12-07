@@ -22,22 +22,22 @@ A downstream market-review dashboard preserves model votes, rule checks and the 
 
 [English case study](https://github.com/Karinazzzz/daily_stock_analysis#readme) · [中文案例](https://github.com/Karinazzzz/daily_stock_analysis/blob/main/docs/portfolio/README.zh-CN.md)
 
-## What did “a little over an hour” actually measure?
+## Can an AI read a cryptography paper without overclaiming?
 
-[![DeepSeek reads a stopwatch, GPT checks the proof, and Gemini examines the locked envelope](assets/research-claim-audit-comic.jpg)](https://github.com/Karinazzzz/llm-crypto-claim-eval#readme)
+[![Three-panel comic: DeepSeek reads a stopwatch, GPT checks the proof, and Gemini examines a locked envelope](assets/llm-crypto-claim-eval-banner.jpg)](https://github.com/Karinazzzz/llm-crypto-claim-eval#readme)
 
-Three models read the same cryptography research excerpt. All three identified the hour as time spent building a proof project. The R8 evidence card places each response beside the source so readers can check that judgment themselves.
+When a new lattice-cryptography note hits the news, executives ask one question: *"Can someone decrypt our communications today?"* Three models answered from frozen excerpts, with responses scored under anonymous A/B/C labels. The v0.2 control tests whether they confuse a "one-hour proof build" with cracking encryption.
 
-[中文研究](https://github.com/Karinazzzz/llm-crypto-claim-eval/blob/main/README.zh-CN.md) · [English study](https://github.com/Karinazzzz/llm-crypto-claim-eval#readme)
+[Read the study](https://github.com/Karinazzzz/llm-crypto-claim-eval#readme) · [中文版](https://github.com/Karinazzzz/llm-crypto-claim-eval/blob/main/README.zh-CN.md)
 
 ```mermaid
 flowchart LR
     A[Reviewing AI decisions] --> B[Forecast evaluation]
     A --> C[Market review]
-    B --> D[Measure revisions and accuracy]
-    C --> E[Trace votes and rule vetoes]
-    A --> F[Research claim audit]
-    F --> G[Check model answers against source evidence]
+    A --> D[Research claim audit]
+    B --> E[Measure revisions and calibration]
+    C --> F[Trace votes and rule vetoes]
+    D --> G[Audit grounding and timing traps]
 ```
 
 [Cover artwork](assets/artwork.md)
