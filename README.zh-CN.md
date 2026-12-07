@@ -24,12 +24,22 @@
 
 [阅读中文工程案例](https://github.com/Karinazzzz/daily_stock_analysis/blob/main/docs/portfolio/README.zh-CN.md) · [English case study](https://github.com/Karinazzzz/daily_stock_analysis#readme)
 
+## 论文里说的“一小时多”，计的是什么时？
+
+[![复古三格漫画：研究员用秒表和放大镜核查证明，密封信件上的锁仍然闭合](assets/research-claim-audit-comic.jpg)](https://github.com/Karinazzzz/llm-crypto-claim-eval/blob/main/README.zh-CN.md)
+
+我让三个模型读同一段密码学研究材料，解释论文里“一小时多”指什么。三份回答都把证明项目的构建耗时与算法运行耗时分清了。展开 R8 证据卡，可以把模型逐字回答和论文原句放在一起核对。
+
+[中文研究](https://github.com/Karinazzzz/llm-crypto-claim-eval/blob/main/README.zh-CN.md) · [English study](https://github.com/Karinazzzz/llm-crypto-claim-eval#readme)
+
 ```mermaid
 flowchart LR
     A[复核 AI 决策] --> B[预测评测]
     A --> C[行情复盘]
     B --> D[衡量改判、覆盖率与命中率]
     C --> E[从最终裁决追溯投票与规则]
+    A --> F[研究主张核查]
+    F --> G[将模型回答与论文原文对照]
 ```
 
 [封面说明](assets/artwork.md)

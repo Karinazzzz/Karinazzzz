@@ -22,12 +22,22 @@ A downstream market-review dashboard preserves model votes, rule checks and the 
 
 [English case study](https://github.com/Karinazzzz/daily_stock_analysis#readme) · [中文案例](https://github.com/Karinazzzz/daily_stock_analysis/blob/main/docs/portfolio/README.zh-CN.md)
 
+## What did “a little over an hour” actually measure?
+
+[![Retro comic of three investigators tracing a stopwatch reading to a proof check beside a locked envelope](assets/research-claim-audit-comic.jpg)](https://github.com/Karinazzzz/llm-crypto-claim-eval#readme)
+
+Three models read the same cryptography research excerpt. All three identified the hour as time spent building a proof project. The R8 evidence card places each response beside the source so readers can check that judgment themselves.
+
+[中文研究](https://github.com/Karinazzzz/llm-crypto-claim-eval/blob/main/README.zh-CN.md) · [English study](https://github.com/Karinazzzz/llm-crypto-claim-eval#readme)
+
 ```mermaid
 flowchart LR
     A[Reviewing AI decisions] --> B[Forecast evaluation]
     A --> C[Market review]
     B --> D[Measure revisions and accuracy]
     C --> E[Trace votes and rule vetoes]
+    A --> F[Research claim audit]
+    F --> G[Check model answers against source evidence]
 ```
 
 [Cover artwork](assets/artwork.md)
