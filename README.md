@@ -24,7 +24,7 @@ A downstream market-review dashboard preserves model votes, rule checks and the 
 
 ## What did “a little over an hour” actually measure?
 
-[![Retro comic of three investigators tracing a stopwatch reading to a proof check beside a locked envelope](assets/research-claim-audit-comic.jpg)](https://github.com/Karinazzzz/llm-crypto-claim-eval#readme)
+[![DeepSeek reads a stopwatch, GPT checks the proof, and Gemini examines the locked envelope](assets/research-claim-audit-comic.jpg)](https://github.com/Karinazzzz/llm-crypto-claim-eval#readme)
 
 Three models read the same cryptography research excerpt. All three identified the hour as time spent building a proof project. The R8 evidence card places each response beside the source so readers can check that judgment themselves.
 

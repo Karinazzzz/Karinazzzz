@@ -26,7 +26,7 @@
 
 ## 论文里说的“一小时多”，计的是什么时？
 
-[![复古三格漫画：研究员用秒表和放大镜核查证明，密封信件上的锁仍然闭合](assets/research-claim-audit-comic.jpg)](https://github.com/Karinazzzz/llm-crypto-claim-eval/blob/main/README.zh-CN.md)
+[![DeepSeek 读秒表，GPT 核查证明，Gemini 查看仍上锁的信封](assets/research-claim-audit-comic.jpg)](https://github.com/Karinazzzz/llm-crypto-claim-eval/blob/main/README.zh-CN.md)
 
 我让三个模型读同一段密码学研究材料，解释论文里“一小时多”指什么。三份回答都把证明项目的构建耗时与算法运行耗时分清了。展开 R8 证据卡，可以把模型逐字回答和论文原句放在一起核对。
 
