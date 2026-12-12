@@ -1,26 +1,27 @@
-# Hi，我是 Elvis 👋
+# 你好，我是 Elvis 👋
 
 中文 · [English](https://github.com/Karinazzzz#readme)
 
-**我很好奇，AI 是怎么做判断的，又是在哪一步出错的？**
+计算机工程硕士，做过政企 AI 产品落地和算力项目交付。平时喜欢看球、研究金融市场，也喜欢折腾各种大模型。
 
-我读的是计算机工程硕士，参与过政企 AI 产品上线和算力项目交付。
+最开始做 AI 评测，纯粹是因为好奇，想看看市面上这么多大模型，到底谁更懂球。
 
-工作之余，我喜欢给 AI 设计小实验。最初，我让九个大模型预测足球比赛。六场比赛里，有五场它们给出了完全相同的预测。**其中两场，九个模型一起猜错了。**
+结果比我想象中有意思得多。六场比赛里，九个模型有五场给出了相同的预测，其中两场还集体猜错了。后来做世界杯预测时，我又发现，允许弃权之后，有些模型干脆挑着比赛答。
 
-从那以后，我想弄明白的问题越来越多。
+比起答案本身，我开始更关心模型是怎么得出这个答案的。
 
-**最近在研究**
+于是就有了下面这些项目。
 
-`大模型评测`　`多智能体系统`　`AI 可靠性`　`决策分析`
+## 最近在折腾的东西
 
-**我的 AI 小实验室 ↓**
+⚽ **[让九个大模型同台预测足球比赛](https://github.com/Karinazzzz/llm-decision-eval/blob/main/README.zh-CN.md)**  
+它们会不会互相影响？听完其他模型的分析，反而把正确答案改错了怎么办？
 
-⚽ **[预测擂台](https://github.com/Karinazzzz/llm-decision-eval/blob/main/README.zh-CN.md)** — 看到其他模型的意见后，AI 会改变自己的预测吗？
+🏛️ **[给 AI 搭一套议会制度](https://github.com/Karinazzzz/daily_stock_analysis/blob/main/docs/portfolio/README.zh-CN.md)**  
+把三权分立的思路搬进行情分析，让不同模型参与提案、审议和否决。
 
-🏛️ **[AI 议会](https://github.com/Karinazzzz/daily_stock_analysis/blob/main/docs/portfolio/README.zh-CN.md)** — 当 AI 评审意见不一时，谁说了算？
-
-🔐 **[证据实验室](https://github.com/Karinazzzz/llm-crypto-claim-eval/blob/main/README.zh-CN.md)** — AI 读论文时，能准确说清研究结论的边界吗？
+🔐 **[让 AI 当一回密码学论文的审稿人](https://github.com/Karinazzzz/llm-crypto-claim-eval/blob/main/README.zh-CN.md)**  
+论文里写的「一个多小时」，究竟是验证数学证明的时间，还是破解加密算法的时间？看看 AI 能不能读明白。
 
 ## 模型复核预测时，哪些判断变了？
 
