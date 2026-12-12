@@ -1,10 +1,26 @@
-# AI 决策评测与复核
+# Hi，我是 Karin 👋
 
 中文 · [English](https://github.com/Karinazzzz#readme)
 
-我拥有计算机工程硕士学位，参与过政企 AI 产品上线和算力项目交付。工作中，我把客户需求转成技术方案。做个人项目时，我会把 AI 的判断拆开，检查它依据了什么、为什么改口、哪条规则决定了结果。
+**我很好奇，AI 是怎么做判断的，又是在哪一步出错的？**
 
-[预测评测 · 复核与弃权](https://github.com/Karinazzzz/llm-decision-eval/blob/main/README.zh-CN.md) · [行情复盘 · 规则否决](https://github.com/Karinazzzz/daily_stock_analysis/blob/main/docs/portfolio/README.zh-CN.md) · [论文解读 · 证据核查](https://github.com/Karinazzzz/llm-crypto-claim-eval/blob/main/README.zh-CN.md)
+我读的是计算机工程硕士，参与过政企 AI 产品上线和算力项目交付。
+
+工作之余，我喜欢给 AI 设计小实验。最初，我让九个大模型预测足球比赛。六场比赛里，有五场它们给出了完全相同的预测。**其中两场，九个模型一起猜错了。**
+
+从那以后，我想弄明白的问题越来越多。
+
+**最近在研究**
+
+`大模型评测`　`多智能体系统`　`AI 可靠性`　`决策分析`
+
+**我的 AI 小实验室 ↓**
+
+⚽ **[预测擂台](https://github.com/Karinazzzz/llm-decision-eval/blob/main/README.zh-CN.md)** — 看到其他模型的意见后，AI 会改变自己的预测吗？
+
+🏛️ **[AI 议会](https://github.com/Karinazzzz/daily_stock_analysis/blob/main/docs/portfolio/README.zh-CN.md)** — 当 AI 评审意见不一时，谁说了算？
+
+🔐 **[证据实验室](https://github.com/Karinazzzz/llm-crypto-claim-eval/blob/main/README.zh-CN.md)** — AI 读论文时，能准确说清研究结论的边界吗？
 
 ## 模型复核预测时，哪些判断变了？
 
