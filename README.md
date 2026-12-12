@@ -2,15 +2,15 @@
 
 English · [中文主页](https://github.com/Karinazzzz/Karinazzzz/blob/main/README.zh-CN.md)
 
-> **For product and risk teams** · Can we tell when AI reviewers change their minds and why a proposal was blocked?
->
-> **For engineers** · Explore paired forecasts, reproducible scoring and a rule-by-rule offline decision replay.
+I hold an M.S. in Computer Engineering and have worked on enterprise AI launches and computing infrastructure projects for public-sector clients. I translate customer requirements into technical proposals. In my independent projects, I trace AI decisions back to the evidence, the review process and the rules that shaped them.
+
+[Forecasts and abstention](https://github.com/Karinazzzz/llm-decision-eval#readme) · [Decision replay](https://github.com/Karinazzzz/daily_stock_analysis#readme) · [Research claim audit](https://github.com/Karinazzzz/llm-crypto-claim-eval#readme)
 
 ## What changes when a model revises its forecast?
 
 [![Retro comic: MiniMax raises the clapperboard as DeepSeek and GPT face off above seven contestants](assets/model-arena-comic.jpg)](https://github.com/Karinazzzz/llm-decision-eval#readme)
 
-In five of six events, all nine models picked the same outcome. Their unanimous pick was right three times and wrong twice. This study examines how much confidence the models assigned, which facts they relied on, and how often they changed their answers during review.
+With peer feedback and fixed prices, models withdrew 19 picks, including 15 that would have been correct. In a separate study, in five of six events, all nine models picked the same outcome. Their unanimous pick was right three times and wrong twice. This study examines how much confidence the models assigned, which facts they relied on, and how often they changed their answers during review.
 
 [Read the study](https://github.com/Karinazzzz/llm-decision-eval#readme) · [中文版](https://github.com/Karinazzzz/llm-decision-eval/blob/main/README.zh-CN.md)
 

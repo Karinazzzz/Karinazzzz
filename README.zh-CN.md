@@ -2,9 +2,9 @@
 
 中文 · [English](https://github.com/Karinazzzz#readme)
 
-> **给产品和风控团队** · AI 在复核时改了哪些判断？一项提案被否决后，能查到原因吗？
->
-> **给工程师** · 可以逐条对照模型的初答与复核记录，复算预测得分，也可以离线复现一条规则如何改变裁决。
+我拥有计算机工程硕士学位，参与过政企 AI 产品上线和算力项目交付。工作中，我把客户需求转成技术方案。做个人项目时，我会把 AI 的判断拆开，检查它依据了什么、为什么改口、哪条规则决定了结果。
+
+[预测评测 · 复核与弃权](https://github.com/Karinazzzz/llm-decision-eval/blob/main/README.zh-CN.md) · [行情复盘 · 规则否决](https://github.com/Karinazzzz/daily_stock_analysis/blob/main/docs/portfolio/README.zh-CN.md) · [论文解读 · 证据核查](https://github.com/Karinazzzz/llm-crypto-claim-eval/blob/main/README.zh-CN.md)
 
 ## 模型复核预测时，哪些判断变了？
 
@@ -12,7 +12,7 @@
 
 六场赛前预测中，有五场是九个模型选中了同一赛果。它们一起猜对三场，也一起猜错两场。我把模型给出的概率和引用的事实放回每场比赛里核对，看同一个结论背后有多少把握、依据是否一致。
 
-在另一批世界杯历史回放里，我原本关心谁猜得准，却发现有些模型会主动跳过比赛。跳过的场次不计入命中率分母，因此我同时统计模型答对了多少，以及它愿意回答多少场。
+在固定价格、展示同伴意见的复核组，模型撤回了 19 个预测，其中 15 个原本正确。在另一批世界杯历史回放里，我原本关心谁猜得准，却发现有些模型会主动跳过比赛。跳过的场次不计入命中率分母，因此我同时统计模型答对了多少，以及它愿意回答多少场。
 
 [阅读中文研究](https://github.com/Karinazzzz/llm-decision-eval/blob/main/README.zh-CN.md) · [English study](https://github.com/Karinazzzz/llm-decision-eval#readme)
 
