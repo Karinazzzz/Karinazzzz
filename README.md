@@ -1,10 +1,26 @@
-# AI decision evaluation and review
+# Hi, I'm Karin 👋
 
 English · [中文主页](https://github.com/Karinazzzz/Karinazzzz/blob/main/README.zh-CN.md)
 
-I hold an M.S. in Computer Engineering and have worked on enterprise AI launches and computing infrastructure projects for public-sector clients. I translate customer requirements into technical proposals. In my independent projects, I trace AI decisions back to the evidence, the review process and the rules that shaped them.
+**I'm curious about how AI makes decisions — and how those decisions go wrong.**
 
-[Forecasts and abstention](https://github.com/Karinazzzz/llm-decision-eval#readme) · [Decision replay](https://github.com/Karinazzzz/daily_stock_analysis#readme) · [Research claim audit](https://github.com/Karinazzzz/llm-crypto-claim-eval#readme)
+I have a master's degree in Computer Engineering and experience bringing AI products and computing infrastructure to enterprise customers.
+
+In my spare time, I run experiments on AI systems. It started with nine models predicting football matches. Five times out of six, they agreed. **Twice, they were all wrong.**
+
+I've been asking questions ever since.
+
+**Currently exploring**
+
+`LLM Evaluation`　`Multi-Agent Systems`　`AI Reliability`　`Decision Analysis`
+
+**My little AI laboratory ↓**
+
+⚽ **[The Prediction Arena](https://github.com/Karinazzzz/llm-decision-eval#readme)** — What happens when AI models influence each other?
+
+🏛️ **[The AI Parliament](https://github.com/Karinazzzz/daily_stock_analysis#readme)** — Who gets the final say when AI agents disagree?
+
+🔐 **[The Evidence Lab](https://github.com/Karinazzzz/llm-crypto-claim-eval#readme)** — Can AI read scientific research without overstating its findings?
 
 ## What changes when a model revises its forecast?
 
